@@ -2,3 +2,4 @@
 *.mov filter=lfs diff=lfs merge=lfs -text
 *.avi filter=lfs diff=lfs merge=lfs -text
 tu_video.mp4 filter=lfs diff=lfs merge=lfs -text
+vídeo_julio.mp4 filter=lfs diff=lfs merge=lfs -text
